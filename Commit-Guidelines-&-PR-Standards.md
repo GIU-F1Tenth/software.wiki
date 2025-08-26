@@ -41,4 +41,4 @@ docs: update README with setup instructions
 3. Merge `dev` into `main` when stable.
 
 ---
-[← Team Rules & Contribution Process](Team-Rules-and-Contribution-Process) | [Next → Repository Conventions](Repository-Conventions)
+[← Team Rules & Contribution Process](Team-Rules-&-Contribution-Process) | [Next → Repository Conventions](Repository-Conventions)

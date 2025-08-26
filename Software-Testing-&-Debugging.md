@@ -19,4 +19,4 @@
 - [ ] Documentation updated if needed.
 
 ---
-[← Coding Style & Best Practices](Coding-Style-and-Best-Practices) | [Next → License & Open Source](License-and-Open-Source)
+[← Coding Style & Best Practices](Coding-Style-&-Best-Practices) | [Next → License & Open Source](License-&-Open-Source)

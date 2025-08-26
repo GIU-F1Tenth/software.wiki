@@ -10,4 +10,4 @@ We kindly request:
 - Contributions back to the project where possible.
 
 ---
-[← Software Testing & Debugging](Software-Testing-and-Debugging) | [Back to Home](Home)
+[← Software Testing & Debugging](Software-Testing-&-Debugging) | [Back to Home](Home)

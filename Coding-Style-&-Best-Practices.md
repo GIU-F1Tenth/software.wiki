@@ -2,6 +2,7 @@
 
 ## General Rules
 - Follow [PEP 8](https://peps.python.org/pep-0008/) for Python code.
+- Follow [docstrings](http://github.com/google/styleguide/blob/gh-pages/pyguide.md#38-comments-and-docstrings) to document Python code.
 - Use clear, descriptive variable and function names.
 - Keep functions small and focused.
 - Add comments for non-obvious logic.
@@ -19,4 +20,4 @@
 - Keep commits logically grouped.
 
 ---
-[← Repository Conventions](Repository-Conventions) | [Next → Software Testing & Debugging](Software-Testing-and-Debugging)
+[← Repository Conventions](Repository-Conventions) | [Next → Software Testing & Debugging](Software-Testing-&-Debugging)

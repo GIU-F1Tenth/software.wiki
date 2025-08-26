@@ -17,4 +17,4 @@
 - Keep configuration files descriptive: `camera_config.yaml`
 
 ---
-[← Commit Guidelines & PR Standards](Commit-Guidelines-and-PR-Standards) | [Next → Coding Style & Best Practices](Coding-Style-and-Best-Practices)
+[← Commit Guidelines & PR Standards](Commit-Guidelines-&-PR-Standards) | [Next → Coding Style & Best Practices](Coding-Style-&-Best-Practices)

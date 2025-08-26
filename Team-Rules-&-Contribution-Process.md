@@ -21,4 +21,4 @@ We use a branch-based workflow for safe, organized software development.
 6. **Merge `dev` into `main`** only when tested and approved.
 
 ---
-[← Home](Home) | [Next → Commit Guidelines & PR Standards](Commit-Guidelines-and-PR-Standards)
+[← Home](Home) | [Next → Commit Guidelines & PR Standards](Commit-Guidelines-&-PR-Standards)
